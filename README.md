@@ -96,4 +96,11 @@ I'm focused on consistent learning, meaningful projects and continuous growth as
 
 ---
 
+### 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nitin-singh-tech&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitin-singh-tech&layout=compact&theme=tokyonight" height="165" />
+</p>
+
 ⭐ *Learning every day. Building with purpose. Growing with technology.*

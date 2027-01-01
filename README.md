@@ -35,6 +35,13 @@ I enjoy transforming ideas into practical projects and exploring how Artificial 
 **AI-Assisted Development**
 - Using AI tools for coding assistance, debugging, understanding code and developing project ideas.
 
+
+### 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,git,github,vscode" />
+</p>
+
 ### 🚀 Featured Projects
 
 #### 🩸 1. LifeLink — Healthcare Web Prototype
